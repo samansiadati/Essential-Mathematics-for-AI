@@ -22,30 +22,33 @@ Companion code, notebooks, and exercises for the book **_Essential Mathematics f
 
 ## What is in this repository
 
-| Folder | Contents |
+Each chapter has its own folder, named `chNN_<topic>/`. Inside, you will find the same set of files:
+
+| File | Contents |
 |---|---|
-| `notebooks/` | One Jupyter notebook (and a matching `.py` script) per chapter |
-| `src/` | Small, reusable implementations used across chapters |
-| `exercises/` | Starter code for the coding exercises |
-| `solutions/` | Worked solutions (try the exercises first!) |
-| `tests/` | Automated checks so that notebooks and solutions keep running |
-| `data/` | Small datasets used in examples |
+| `labN_<topic>.py` | One script per lab section of the chapter's Code Lab |
+| `chNN_notebook.ipynb` | All the chapter's labs in one notebook (runs in Colab) |
+| `exercises.py` | Starter code for the coding exercises |
+| `solutions.py` | Worked solutions (try the exercises first!) |
+| `README.md` | What the chapter's files cover and how to run them |
+
+Other top-level items: `tests/` (automated checks that every lab runs and every solution is correct) and `.github/workflows/` (continuous integration).
 
 ## Chapters
 
 | # | Chapter | Status |
 |---|---|---|
-| 1 | Numbers, Sets, and Logic | Available |
+| 1 | [Numbers, Sets, and Logic](ch01_numbers_sets_logic) | Available |
 | 2 | Arithmetic and Order of Operations | Available |
-| 3 | Fractions, Decimals, and Percents | Planned |
-| 4 | Ratios and Proportions | Planned |
-| 5 | Basic Algebra and Equations | Planned |
-| 6 | Functions and Graphs | Planned |
-| 7 | Basic Algebraic Manipulations | Planned |
-| 8 | Coordinate Systems and Graphs | Planned |
-| 9 | Inequalities and Absolute Values | Planned |
-| 10 | Sequences and Series | Planned |
-| 11 | Word Problems and Mathematical Modeling | Planned |
+| 3 | Fractions, Decimals, and Percents | Available |
+| 4 | Ratios and Proportions | Available |
+| 5 | Basic Algebra and Equations | Available |
+| 6 | Functions and Graphs | Available |
+| 7 | Basic Algebraic Manipulations | Available |
+| 8 | Coordinate Systems and Graphs | Available |
+| 9 | Inequalities and Absolute Values | Available |
+| 10 | Sequences and Series | Available |
+| 11 | Word Problems and Mathematical Modeling | Available |
 
 The outline may change as the book develops.
 
@@ -58,7 +61,7 @@ Every chapter follows the same pattern: motivation, intuition, definitions, work
 Open a notebook in Google Colab by replacing the placeholders in this link:
 
 ```
-https://colab.research.google.com/github/<your-username>/Essential-Mathematics-for-AI/blob/main/notebooks/ch01_numbers_sets_logic.ipynb
+https://colab.research.google.com/github/<your-username>/Essential-Mathematics-for-AI/blob/main/ch01_numbers_sets_logic/ch01_notebook.ipynb
 ```
 
 ### Option 2: Run locally
@@ -81,10 +84,11 @@ conda env create -f environment.yml
 conda activate essential-math-ai
 ```
 
-Run a chapter's lab as a plain script:
+Run a lab as a plain script, and run all the tests:
 
 ```bash
-python notebooks/ch01_code_lab.py
+python ch01_numbers_sets_logic/lab1_floating_point.py
+pytest -q
 ```
 
 ## Repository layout
@@ -96,15 +100,19 @@ python notebooks/ch01_code_lab.py
 ├── CITATION.cff
 ├── requirements.txt
 ├── environment.yml
-├── notebooks/
-│   ├── ch01_numbers_sets_logic.ipynb
-│   ├── ch01_code_lab.py
-│   └── ch02_arithmetic_order_of_operations.ipynb
-├── src/
-├── exercises/
-├── solutions/
+├── ch01_numbers_sets_logic/
+│   ├── README.md
+│   ├── lab1_floating_point.py
+│   ├── lab2_sets.py
+│   ├── lab3_logic_neuron.py
+│   ├── lab4_preprocessing.py
+│   ├── ch01_notebook.ipynb
+│   ├── exercises.py
+│   └── solutions.py
+├── ch02_arithmetic_order_of_operations/
+│   └── ...
 ├── tests/
-├── data/
+│   └── test_ch01.py
 └── .github/workflows/ci.yml
 ```
 
@@ -124,8 +132,8 @@ pytest
 ## How to use this material
 
 1. Read the chapter in the book.
-2. Run the matching notebook and **change the code**: modify inputs, break things, and see what happens.
-3. Attempt the coding exercises in `exercises/` before looking at `solutions/`.
+2. Open the chapter's folder and run its notebook or lab scripts. **Change the code**: modify inputs, break things, and see what happens.
+3. Attempt the coding exercises in the chapter's `exercises.py` before looking at `solutions.py`.
 4. Try the challenge problems to go deeper.
 
 ## Contributing
