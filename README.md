@@ -1,8 +1,6 @@
 # Essential-Mathematics-for-AI
 
-# Mathematical and Statistical Foundations of AI
-
-Companion code, notebooks, and exercises for the book **_Mathematical and Statistical Foundations of AI_** by **Saman Siadati**.
+Companion code, notebooks, and exercises for the book **_Essential-Mathematics-for-AI_** by **Saman Siadati**.
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.15713364-blue)](https://doi.org/10.5281/zenodo.15713364)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
@@ -143,7 +141,7 @@ If you find this book or code useful, you may cite it (citation is appreciated b
 
 ## Author
 
-**Saman Siadati**: mathematician (B.Sc. Applied Mathematics), statistical data analyst, and data scientist.
+**Saman Siadati**: AI Researcher.
 
 ---
 
